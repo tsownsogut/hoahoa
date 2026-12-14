@@ -9,6 +9,9 @@ import { createAudio } from './audio.js';
 import { createTimeline } from './animations.js';
 import { setupInteractions } from './interactions.js';
 import { TEXT } from './config.js';
+import { inject } from '@vercel/analytics';
+
+inject();
 
 const canvas = document.getElementById('scene');
 
